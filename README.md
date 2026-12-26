@@ -44,7 +44,7 @@ app/src/main/java/com/example/quitely/
 1. Install [Android Studio](https://developer.android.com/studio) (latest stable).
 2. Clone the repo, or download it as a ZIP and extract it:
    ```bash
-   git clone https://github.com/<your-username>/Quietly.git
+   git clone https://github.com/bristibisai/Quietly.git
    ```
 3. In Android Studio choose **File → Open** and select the `Quietly` folder. Let Gradle sync finish (first sync downloads dependencies).
 4. Connect an Android phone with USB debugging on, or start an emulator (API 26+).
