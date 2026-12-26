@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Soft background aura -->
+    <path
+        android:fillColor="#F0EAFD"
+        android:pathData="M60,10A50,50 0 1,1 10,60A50,50 0 0,1 60,10Z" />
+    <!-- Calendar Card Base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,36h52c4.4,0 8,3.6 8,8v42c0,4.4 -3.6,8 -8,8H34c-4.4,0 -8,-3.6 -8,-8V44c0,-4.4 3.6,-8 8,-8z" />
+    <path
+        android:strokeColor="#E6DCF8"
+        android:strokeWidth="2"
+        android:pathData="M34,36h52c4.4,0 8,3.6 8,8v42c0,4.4 -3.6,8 -8,8H34c-4.4,0 -8,-3.6 -8,-8V44c0,-4.4 3.6,-8 8,-8z" />
+    <!-- Top header band -->
+    <path
+        android:fillColor="#8C66F8"
+        android:pathData="M26,44c0,-4.4 3.6,-8 8,-8h52c4.4,0 8,3.6 8,8v12H26z" />
+    <!-- Calendar rings / binders -->
+    <path
+        android:strokeColor="#5835C4"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M42,30v12M54,30v12M66,30v12M78,30v12" />
+    <!-- Grid dots -->
+    <path
+        android:fillColor="#D8C7F7"
+        android:pathData="M38,66h6v6h-6zM52,66h6v6h-6zM66,66h6v6h-6zM38,78h6v6h-6zM52,78h6v6h-6z" />
+    <!-- Clock badge in lower right -->
+    <path
+        android:fillColor="#6E4FE6"
+        android:pathData="M84,84m-16,0a16,16 0 1,1 32,0a16,16 0 1,1 -32,0" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M84,74v10l6,3" />
+</vector>

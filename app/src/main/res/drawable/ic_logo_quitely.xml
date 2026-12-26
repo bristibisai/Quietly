@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Crescent Moon Body -->
+    <path
+        android:fillColor="#6E4FE6"
+        android:pathData="M24,4C12.95,4 4,12.95 4,24C4,35.05 12.95,44 24,44C32.16,44 39.12,39.13 42.19,32.14C33.15,33.18 25.13,26.16 25.13,17.12C25.13,11.83 27.73,7.15 31.74,4.32C29.33,4.11 26.71,4 24,4Z" />
+    <!-- Muted Speaker Inside Crescent -->
+    <!-- Speaker Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M29,21L33,21L37,17L37,31L33,27L29,27Z" />
+    <!-- Mute Slash -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M39,21L43,27M43,21L39,27" />
+</vector>

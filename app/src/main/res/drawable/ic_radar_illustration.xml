@@ -1,0 +1,105 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp"
+    android:height="180dp"
+    android:viewportWidth="280"
+    android:viewportHeight="180">
+
+    <!-- Isometric Grid Ground (Soft Lavender Rhombus / Diamond) -->
+    <!-- Grid Base Layer -->
+    <path
+        android:fillColor="#F3EEFD"
+        android:strokeColor="#E3D7FA"
+        android:strokeWidth="1.5"
+        android:pathData="M140,24 L255,88 L140,152 L25,88 Z" />
+
+    <!-- Isometric Grid Lines -->
+    <path
+        android:strokeColor="#E0D2F8"
+        android:strokeWidth="1"
+        android:pathData="M54,72 L168,136 M82,56 L196,120 M111,40 L225,104" />
+    <path
+        android:strokeColor="#E0D2F8"
+        android:strokeWidth="1"
+        android:pathData="M82,120 L196,56 M111,136 L225,72 M54,104 L168,40" />
+
+    <!-- Isometric Concentric Radar Rings on Ground -->
+    <!-- Outer Ring -->
+    <path
+        android:fillColor="#156E4FE6"
+        android:strokeColor="#CBB5F8"
+        android:strokeWidth="1.5"
+        android:pathData="M140,58 C176,58 206,71.5 206,88 C206,104.5 176,118 140,118 C104,118 74,104.5 74,88 C74,71.5 104,58 140,58 Z" />
+    <!-- Middle Ring -->
+    <path
+        android:fillColor="#256E4FE6"
+        android:strokeColor="#B194F4"
+        android:strokeWidth="1.5"
+        android:pathData="M140,68 C164,68 184,77 184,88 C184,99 164,108 140,108 C116,108 96,99 96,88 C96,77 116,68 140,68 Z" />
+    <!-- Inner Ground Focal Circle -->
+    <path
+        android:fillColor="#506E4FE6"
+        android:pathData="M140,78 C153,78 164,82.5 164,88 C164,93.5 153,98 140,98 C127,98 116,93.5 116,88 C116,82.5 127,78 140,78 Z" />
+
+    <!-- Isometric Low-Poly Trees -->
+    <!-- Tree 1 (Left background) -->
+    <path
+        android:fillColor="#C4B4F2"
+        android:pathData="M39,82 L44,85 L39,88 L34,85 Z" />
+    <path
+        android:fillColor="#9B80E8"
+        android:pathData="M39,64 L45,78 L39,83 L33,78 Z" />
+    <path
+        android:fillColor="#B7A3F0"
+        android:pathData="M39,64 L45,78 L39,83 Z" />
+
+    <!-- Tree 2 (Left Foreground) -->
+    <path
+        android:fillColor="#C4B4F2"
+        android:pathData="M52,106 L58,109 L52,112 L46,109 Z" />
+    <path
+        android:fillColor="#9B80E8"
+        android:pathData="M52,86 L59,102 L52,107 L45,102 Z" />
+    <path
+        android:fillColor="#B7A3F0"
+        android:pathData="M52,86 L59,102 L52,107 Z" />
+
+    <!-- Tree 3 (Right Foreground) -->
+    <path
+        android:fillColor="#C4B4F2"
+        android:pathData="M226,106 L232,109 L226,112 L220,109 Z" />
+    <path
+        android:fillColor="#9B80E8"
+        android:pathData="M226,86 L233,102 L226,107 L219,102 Z" />
+    <path
+        android:fillColor="#B7A3F0"
+        android:pathData="M226,86 L233,102 L226,107 Z" />
+
+    <!-- Isometric Cute Small Building (Right background) -->
+    <!-- Roof -->
+    <path
+        android:fillColor="#D8C8F8"
+        android:pathData="M220,52 L236,60 L224,66 L208,58 Z" />
+    <!-- Front Face -->
+    <path
+        android:fillColor="#B19AF0"
+        android:pathData="M208,58 L224,66 L224,78 L208,70 Z" />
+    <!-- Side Face -->
+    <path
+        android:fillColor="#9375E6"
+        android:pathData="M224,66 L236,60 L236,72 L224,78 Z" />
+
+    <!-- Central Glowing 3D Location Pin -->
+    <!-- Floating Pin Shadow -->
+    <path
+        android:fillColor="#354924A0"
+        android:pathData="M140,84 C146,84 151,86 151,88 C151,90 146,92 140,92 C134,92 129,90 129,88 C129,86 134,84 140,84 Z" />
+
+    <!-- Large 3D Pin -->
+    <path
+        android:fillColor="#6E4FE6"
+        android:pathData="M140,40 C128,40 119,49 119,61 C119,76 140,92 140,92 C140,92 161,76 161,61 C161,49 152,40 140,40 Z" />
+    <!-- Inner Pin White Dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M140,55 A6,6 0 1,1 140,67 A6,6 0 0,1 140,55 Z" />
+</vector>

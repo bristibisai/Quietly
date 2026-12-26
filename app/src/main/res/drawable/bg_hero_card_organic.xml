@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="260dp"
+    android:viewportWidth="360"
+    android:viewportHeight="260">
+    <!-- Soft lavender cloud wave on top right and left -->
+    <path
+        android:fillColor="#156E4FE6"
+        android:pathData="M-20,180 C40,110 90,210 180,160 C270,110 320,190 380,140 L380,260 L-20,260 Z" />
+    <path
+        android:fillColor="#0D6E4FE6"
+        android:pathData="M-20,90 C50,20 120,130 200,70 C280,10 320,110 380,60 L380,260 L-20,260 Z" />
+</vector>

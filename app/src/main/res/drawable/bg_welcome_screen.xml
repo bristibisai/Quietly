@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="780dp"
+    android:viewportWidth="360"
+    android:viewportHeight="780">
+
+    <!-- Base Gradient Fill -->
+    <path
+        android:pathData="M0,0h360v780h-360z">
+        <aapt:attr name="android:fillColor" xmlns:aapt="http://schemas.android.com/aapt">
+            <gradient
+                android:angle="270"
+                android:startX="180"
+                android:startY="0"
+                android:endX="180"
+                android:endY="780"
+                android:startColor="#261159"
+                android:centerColor="#461E96"
+                android:endColor="#6E3FD8"
+                android:type="linear" />
+        </aapt:attr>
+    </path>
+
+    <!-- Star Particles in sky -->
+    <path
+        android:fillColor="#50FFFFFF"
+        android:pathData="M60,120L61.5,125L66.5,126.5L61.5,128L60,133L58.5,128L53.5,126.5L58.5,125Z" />
+    <path
+        android:fillColor="#70FFFFFF"
+        android:pathData="M310,180L311.5,185L316.5,186.5L311.5,188L310,193L308.5,188L303.5,186.5L308.5,185Z" />
+    <path
+        android:fillColor="#40FFFFFF"
+        android:pathData="M80,320L81,323L84,324L81,325L80,328L79,325L76,324L79,323Z" />
+    <path
+        android:fillColor="#60FFFFFF"
+        android:pathData="M290,380L291,383L294,384L291,385L290,388L289,385L286,384L289,383Z" />
+
+    <!-- Wave Layer 1 (Upper Wave) -->
+    <path
+        android:fillColor="#30FFFFFF"
+        android:pathData="M0,660 C90,620 180,720 270,670 C310,648 340,655 360,665 L360,780 L0,780 Z" />
+
+    <!-- Wave Layer 2 (Middle Wave) -->
+    <path
+        android:fillColor="#308B68F8"
+        android:pathData="M0,690 C100,740 220,650 300,700 C330,719 350,712 360,705 L360,780 L0,780 Z" />
+
+    <!-- Wave Layer 3 (Bottom Wave) -->
+    <path
+        android:fillColor="#45A07CF8"
+        android:pathData="M0,725 C80,685 180,755 280,720 C320,706 345,715 360,722 L360,780 L0,780 Z" />
+</vector>
