@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Purple / Violet Theme -->
+    <color name="primary">#6E4FE6</color>
+    <color name="primary_dark">#5839D6</color>
+    <color name="primary_light">#EFEAFF</color>
+    <color name="primary_light_alt">#E5DCFC</color>
+    <color name="primary_lighter">#F7F4FE</color>
+    <color name="secondary">#8B68F8</color>
+    <color name="secondary_light">#F3F0FC</color>
+    <color name="primary_gradient_start">#6E4FE6</color>
+    <color name="primary_gradient_end">#8B68F8</color>
+
+    <!-- Backgrounds & Surfaces -->
+    <color name="background">#F6F4FD</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_stroke">#ECE7F8</color>
+    <color name="divider">#EFEAF6</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#1E163B</color>
+    <color name="text_secondary">#756E8A</color>
+    <color name="text_tertiary">#A29DB5</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Status & Sound States -->
+    <color name="state_normal">#10B981</color>
+    <color name="state_normal_dark">#059669</color>
+    <color name="state_normal_light">#ECFDF5</color>
+    <color name="state_normal_border">#A7F3D0</color>
+    <color name="state_vibrate">#0EA5E9</color>
+    <color name="state_vibrate_dark">#0284C7</color>
+    <color name="state_vibrate_light">#F0F9FF</color>
+    <color name="state_vibrate_border">#BAE6FD</color>
+    <color name="state_silent">#6E4FE6</color>
+    <color name="state_silent_dark">#5839D6</color>
+    <color name="state_silent_light">#EFEAFF</color>
+    <color name="state_silent_border">#DDD6FE</color>
+    <color name="state_disabled">#94A3B8</color>
+    <color name="state_disabled_light">#F1F5F9</color>
+    <color name="state_disabled_border">#E2E8F0</color>
+
+    <!-- Category / History Badges -->
+    <color name="badge_cyan_bg">#E0F2FE</color>
+    <color name="badge_cyan_text">#0284C7</color>
+    <color name="badge_purple_bg">#EFEAFF</color>
+    <color name="badge_purple_text">#6E4FE6</color>
+
+    <!-- Hero Glowing Aura Rings -->
+    <color name="ring_aura_outer">#E8DCFB</color>
+    <color name="ring_aura_middle">#D5C1FA</color>
+    <color name="ring_aura_inner">#6E4FE6</color>
+    <color name="glow_silent">#306E4FE6</color>
+    <color name="glow_vibrate">#250EA5E9</color>
+    <color name="glow_normal">#2510B981</color>
+    <color name="card_surface_elevated">#FFFFFF</color>
+    <color name="tag_bg_neutral">#EFEAFF</color>
+
+    <!-- Splash / Welcome Screen Gradient -->
+    <color name="welcome_grad_top">#261159</color>
+    <color name="welcome_grad_mid">#482098</color>
+    <color name="welcome_grad_bottom">#6E3FD8</color>
+    <color name="welcome_wave_1">#35167A</color>
+    <color name="welcome_wave_2">#4D219F</color>
+    <color name="welcome_wave_3">#6B38CB</color>
+    <color name="welcome_pill_bg">#26FFFFFF</color>
+    <color name="welcome_pill_stroke">#40FFFFFF</color>
+
+    <!-- Alerts / System -->
+    <color name="danger">#E53E3E</color>
+    <color name="danger_light">#FFF5F5</color>
+    <color name="warning">#DD6B20</color>
+    <color name="warning_light">#FFFAF0</color>
+    <color name="success">#10B981</color>
+
+    <!-- Basics -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+    <color name="ripple_light">#1A6E4FE6</color>
+</resources>
